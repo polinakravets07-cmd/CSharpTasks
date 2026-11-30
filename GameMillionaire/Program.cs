@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 namespace GameMillionaire
 {
     internal class Program
@@ -97,7 +97,7 @@ namespace GameMillionaire
                 Console.WriteLine("Неправильна відповідь");
                 return;
             }
-            Console.WriteLine("Потосний рахунок: " + score);
+            Console.WriteLine("Поточний рахунок: " + score);
             Console.WriteLine("Вітаємо! Ви відповіли на всі питання!");
 
             Console.ReadKey();
